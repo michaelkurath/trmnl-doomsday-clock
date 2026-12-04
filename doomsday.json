@@ -1,6 +1,6 @@
 {
   "source": "https://en.wikipedia.org/wiki/Doomsday_Clock",
-  "updated_at": "2026-12-03T07:01:45.338Z",
+  "updated_at": "2026-12-04T14:42:32.062Z",
   "current": {
     "year": 2026,
     "seconds_to_midnight": 85
@@ -28,7 +28,7 @@
     },
     {
       "year": 2017,
-      "seconds": 5100
+      "seconds": 4800
     },
     {
       "year": 2018,
@@ -142,7 +142,7 @@
     },
     {
       "year": 2017,
-      "seconds": 5100
+      "seconds": 4800
     },
     {
       "year": 2018,
